@@ -1,0 +1,1001 @@
+ShipMode,Segment,Country,City,State,PostalCode,Region,Category,SubCategory,Sales,Quantity,Discount,Profit
+"Second Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Bookcases,261.96,2,0.00,41.91
+"Second Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Chairs,731.94,3,0.00,219.58
+"Second Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Labels,14.62,2,0.00,6.87
+"Standard Class",Consumer,"United States","Fort Lauderdale",Florida,33311,South,Furniture,Tables,957.58,5,0.45,-383.03
+"Standard Class",Consumer,"United States","Fort Lauderdale",Florida,33311,South,"Office Supplies",Storage,22.37,2,0.20,2.52
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Furniture,Furnishings,48.86,7,0.00,14.17
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Art,7.28,4,0.00,1.97
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,907.15,6,0.20,90.72
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Binders,18.50,3,0.20,5.78
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Appliances,114.90,5,0.00,34.47
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Furniture,Tables,1706.18,9,0.20,85.31
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,911.42,4,0.20,68.36
+"Standard Class",Consumer,"United States",Concord,"North Carolina",28027,South,"Office Supplies",Paper,15.55,3,0.20,5.44
+"Standard Class",Consumer,"United States",Seattle,Washington,98103,West,"Office Supplies",Binders,407.98,3,0.20,132.59
+"Standard Class","Home Office","United States","Fort Worth",Texas,76106,Central,"Office Supplies",Appliances,68.81,5,0.80,-123.86
+"Standard Class","Home Office","United States","Fort Worth",Texas,76106,Central,"Office Supplies",Binders,2.54,3,0.80,-3.82
+"Standard Class",Consumer,"United States",Madison,Wisconsin,53711,Central,"Office Supplies",Storage,665.88,6,0.00,13.32
+"Second Class",Consumer,"United States","West Jordan",Utah,84084,West,"Office Supplies",Storage,55.50,2,0.00,9.99
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Art,8.56,2,0.00,2.48
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,Technology,Phones,213.48,3,0.20,16.01
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Binders,22.72,4,0.20,7.38
+"Standard Class",Corporate,"United States",Fremont,Nebraska,68025,Central,"Office Supplies",Art,19.46,7,0.00,5.06
+"Standard Class",Corporate,"United States",Fremont,Nebraska,68025,Central,"Office Supplies",Appliances,60.34,7,0.00,15.69
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Chairs,71.37,2,0.30,-1.02
+"Standard Class",Consumer,"United States",Orem,Utah,84057,West,Furniture,Tables,1044.63,3,0.00,240.26
+"Second Class",Consumer,"United States","Los Angeles",California,90049,West,"Office Supplies",Binders,11.65,2,0.20,4.22
+"Second Class",Consumer,"United States","Los Angeles",California,90049,West,Technology,Accessories,90.57,3,0.00,11.77
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Bookcases,3083.43,7,0.50,-1665.05
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,9.62,2,0.70,-7.05
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,124.20,3,0.20,15.53
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Envelopes,3.26,2,0.20,1.10
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Art,86.30,6,0.20,9.71
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,6.86,6,0.70,-5.72
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Art,15.76,2,0.20,3.55
+"Second Class","Home Office","United States",Houston,Texas,77095,Central,"Office Supplies",Paper,29.47,3,0.20,9.95
+"First Class",Corporate,"United States",Richardson,Texas,75080,Central,Technology,Phones,1097.54,7,0.20,123.47
+"First Class",Corporate,"United States",Richardson,Texas,75080,Central,Furniture,Furnishings,190.92,5,0.60,-147.96
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,"Office Supplies",Envelopes,113.33,9,0.20,35.42
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,Furniture,Bookcases,532.40,3,0.32,-46.98
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,Furniture,Chairs,212.06,3,0.30,-15.15
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,Technology,Phones,371.17,4,0.20,41.76
+"Standard Class",Corporate,"United States",Naperville,Illinois,60540,Central,Technology,Phones,147.17,4,0.20,16.56
+"Standard Class",Corporate,"United States","Los Angeles",California,90049,West,"Office Supplies",Storage,77.88,2,0.00,3.89
+"Standard Class",Corporate,"United States",Melbourne,Florida,32935,South,"Office Supplies",Storage,95.62,2,0.20,9.56
+"First Class",Corporate,"United States",Eagan,Minnesota,55122,Central,Technology,Accessories,45.98,2,0.00,19.77
+"First Class",Corporate,"United States",Eagan,Minnesota,55122,Central,"Office Supplies",Binders,17.46,2,0.00,8.21
+"Second Class",Consumer,"United States",Westland,Michigan,48185,Central,"Office Supplies",Storage,211.96,4,0.00,8.48
+"Standard Class",Consumer,"United States",Dover,Delaware,19901,East,Technology,Accessories,45.00,3,0.00,4.95
+"Standard Class",Consumer,"United States",Dover,Delaware,19901,East,Technology,Phones,21.80,2,0.00,6.10
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,"Office Supplies",Binders,38.22,6,0.00,17.96
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,"Office Supplies",Labels,75.18,6,0.00,35.33
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,Furniture,Furnishings,6.16,2,0.00,2.96
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,Furniture,Chairs,89.99,1,0.00,17.10
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Fasteners,15.26,7,0.00,6.26
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,Technology,Phones,1029.95,5,0.00,298.69
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Storage,208.56,6,0.00,52.14
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Paper,32.40,5,0.00,15.55
+"First Class",Consumer,"United States",Troy,"New York",12180,East,Furniture,Chairs,319.41,5,0.10,7.10
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Paper,14.56,2,0.00,6.99
+"First Class",Consumer,"United States",Troy,"New York",12180,East,Technology,Accessories,30.00,2,0.00,3.30
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Binders,48.48,4,0.20,16.36
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Art,1.68,1,0.00,0.84
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Technology,Accessories,13.98,2,0.00,6.15
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Binders,25.82,6,0.20,9.36
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,146.73,3,0.00,68.96
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Furnishings,79.76,4,0.00,22.33
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,Furniture,Chairs,213.12,5,0.30,-15.22
+"Standard Class",Corporate,"United States",Gilbert,Arizona,85234,West,"Office Supplies",Art,1113.02,8,0.20,111.30
+"Standard Class",Corporate,"United States",Gilbert,Arizona,85234,West,Technology,Phones,167.97,4,0.20,62.99
+"First Class",Consumer,"United States",Springfield,Virginia,22153,South,"Office Supplies",Paper,75.88,2,0.00,35.66
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,4.62,1,0.20,1.73
+"Second Class",Consumer,"United States",Jackson,Michigan,49201,Central,"Office Supplies",Paper,19.05,3,0.00,8.76
+"Standard Class",Consumer,"United States",Memphis,Tennessee,38109,South,Furniture,Chairs,831.94,8,0.20,-114.39
+"Standard Class",Consumer,"United States",Memphis,Tennessee,38109,South,Furniture,Furnishings,97.04,2,0.20,1.21
+"Standard Class",Consumer,"United States",Memphis,Tennessee,38109,South,"Office Supplies",Storage,72.78,1,0.20,-18.20
+"First Class",Corporate,"United States",Houston,Texas,77041,Central,"Office Supplies",Binders,1.25,3,0.80,-1.93
+"First Class",Corporate,"United States",Houston,Texas,77041,Central,Furniture,Furnishings,9.71,3,0.60,-5.82
+"First Class",Corporate,"United States",Houston,Texas,77041,Central,"Office Supplies",Storage,27.24,3,0.20,2.72
+"Second Class",Consumer,"United States",Houston,Texas,77070,Central,Furniture,Furnishings,19.30,5,0.60,-14.48
+"First Class",Corporate,"United States",Decatur,Alabama,35601,South,"Office Supplies",Appliances,208.16,1,0.00,56.20
+"First Class",Corporate,"United States",Decatur,Alabama,35601,South,"Office Supplies",Binders,16.74,3,0.00,8.04
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Art,14.90,5,0.00,4.17
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Storage,21.39,1,0.00,6.20
+"Standard Class",Corporate,"United States",Durham,"North Carolina",27707,South,"Office Supplies",Envelopes,200.98,7,0.20,62.81
+"First Class","Home Office","United States",Chicago,Illinois,60623,Central,"Office Supplies",Storage,230.38,3,0.20,-48.95
+"Second Class",Consumer,"United States",Columbia,"South Carolina",29203,South,Furniture,Chairs,301.96,2,0.00,33.22
+"Standard Class",Consumer,"United States",Rochester,Minnesota,55901,Central,Technology,Accessories,19.99,1,0.00,6.80
+"Standard Class",Consumer,"United States",Rochester,Minnesota,55901,Central,"Office Supplies",Labels,6.16,2,0.00,2.96
+"Second Class","Home Office","United States",Houston,Texas,77095,Central,"Office Supplies",Storage,158.37,7,0.20,13.86
+"Standard Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Art,20.10,3,0.00,6.63
+"Standard Class",Corporate,"United States","Los Angeles",California,90036,West,Technology,Phones,73.58,2,0.20,8.28
+"Standard Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Paper,6.48,1,0.00,3.11
+"Second Class",Consumer,"United States",Minneapolis,Minnesota,55407,Central,"Office Supplies",Paper,12.96,2,0.00,6.22
+"Second Class",Consumer,"United States",Minneapolis,Minnesota,55407,Central,Furniture,Furnishings,53.34,3,0.00,16.54
+"Second Class",Consumer,"United States",Minneapolis,Minnesota,55407,Central,"Office Supplies",Binders,32.96,2,0.00,16.15
+"Standard Class","Home Office","United States",Portland,Oregon,97206,West,"Office Supplies",Binders,5.68,1,0.70,-3.79
+"Second Class","Home Office","United States","New York City","New York",10009,East,Furniture,Furnishings,96.53,7,0.00,40.54
+"First Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,51.31,3,0.20,17.96
+"Standard Class",Corporate,"United States","Saint Paul",Minnesota,55106,Central,"Office Supplies",Appliances,77.88,6,0.00,22.59
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,"Office Supplies",Paper,64.62,7,0.20,22.62
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,Technology,Accessories,95.98,3,0.20,-10.80
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,"Office Supplies",Binders,1.79,3,0.80,-3.04
+"Second Class",Consumer,"United States",Rochester,Minnesota,55901,Central,"Office Supplies",Paper,23.92,4,0.00,11.72
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,Technology,Accessories,238.90,6,0.20,-26.88
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,Furniture,Furnishings,102.36,3,0.20,-3.84
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Binders,36.88,3,0.70,-25.82
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,Technology,Accessories,74.11,8,0.20,17.60
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,Technology,Phones,27.99,1,0.20,2.10
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Art,3.30,1,0.20,1.07
+"Standard Class","Home Office","United States","Orland Park",Illinois,60462,Central,Technology,Accessories,339.96,5,0.20,67.99
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,Furniture,Furnishings,41.96,2,0.00,10.91
+"Standard Class",Consumer,"United States",Urbandale,Iowa,50322,Central,"Office Supplies",Art,75.96,2,0.00,22.79
+"Standard Class",Consumer,"United States",Urbandale,Iowa,50322,Central,"Office Supplies",Binders,27.24,6,0.00,13.35
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Fasteners,40.10,14,0.20,14.53
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Envelopes,4.72,2,0.20,1.65
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Paper,23.98,3,0.20,7.49
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Envelopes,130.46,6,0.20,44.03
+"Standard Class",Consumer,"United States",Seattle,Washington,98103,West,Furniture,Tables,787.53,3,0.00,165.38
+"Standard Class",Corporate,"United States",Bristol,Tennessee,37620,South,"Office Supplies",Binders,157.79,1,0.70,-115.72
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,Furniture,Furnishings,47.04,3,0.00,18.35
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,"Office Supplies",Binders,30.84,4,0.00,13.88
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,"Office Supplies",Storage,226.56,6,0.00,63.44
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,"Office Supplies",Envelopes,115.02,9,0.00,51.76
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,Technology,Phones,68.04,7,0.00,19.73
+"Second Class","Home Office","United States",Houston,Texas,77041,Central,Furniture,Chairs,600.56,3,0.30,-8.58
+"Standard Class",Consumer,"United States",Bloomington,Illinois,61701,Central,Furniture,Tables,617.70,6,0.50,-407.68
+"Standard Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Binders,2.39,2,0.70,-1.83
+"Standard Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Storage,243.99,7,0.20,30.50
+"Second Class","Home Office","United States","Los Angeles",California,90004,West,Furniture,Chairs,81.42,2,0.20,-9.16
+"Second Class","Home Office","United States","Los Angeles",California,90004,West,Furniture,Furnishings,238.56,3,0.00,26.24
+"First Class",Corporate,"United States",Columbus,Ohio,43229,East,Technology,Phones,59.97,5,0.40,-11.99
+"First Class",Corporate,"United States",Columbus,Ohio,43229,East,"Office Supplies",Paper,78.30,2,0.20,29.36
+"First Class",Corporate,"United States",Columbus,Ohio,43229,East,"Office Supplies",Fasteners,21.46,9,0.20,6.97
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Paper,20.04,3,0.00,9.62
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Paper,35.44,1,0.00,16.66
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Art,11.52,4,0.00,3.46
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Fasteners,4.02,2,0.00,1.97
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Binders,76.18,3,0.20,26.66
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Supplies,65.88,6,0.00,18.45
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,Furniture,Furnishings,43.12,14,0.00,20.70
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,82.80,2,0.20,10.35
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Art,8.82,3,0.00,2.38
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Envelopes,10.86,3,0.00,5.10
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Paper,143.70,3,0.00,68.98
+"Standard Class",Consumer,"United States",Independence,Missouri,64055,Central,"Office Supplies",Appliances,839.43,3,0.00,218.25
+"Standard Class",Consumer,"United States",Pasadena,California,91104,West,"Office Supplies",Storage,671.93,7,0.00,20.16
+"Standard Class","Home Office","United States",Newark,Ohio,43055,East,Furniture,Furnishings,93.89,4,0.20,12.91
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,Technology,Phones,384.45,11,0.00,103.80
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,Technology,Phones,149.97,3,0.00,6.00
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,Furniture,Chairs,1951.84,8,0.00,585.55
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,"Office Supplies",Binders,171.55,5,0.00,80.63
+"First Class","Home Office","United States",Scottsdale,Arizona,85254,West,"Office Supplies",Appliances,157.92,5,0.20,17.77
+"First Class","Home Office","United States",Scottsdale,Arizona,85254,West,Technology,Phones,203.18,2,0.20,15.24
+"First Class",Corporate,"United States","San Jose",California,95123,West,"Office Supplies",Paper,58.38,7,0.00,26.27
+"First Class",Corporate,"United States","San Jose",California,95123,West,"Office Supplies",Paper,105.52,4,0.00,48.54
+"First Class",Corporate,"United States","San Jose",California,95123,West,"Office Supplies",Storage,80.88,6,0.00,21.03
+"Standard Class","Home Office","United States",Seattle,Washington,98105,West,"Office Supplies",Art,6.63,3,0.00,1.79
+"Second Class",Consumer,"United States",Seattle,Washington,98115,West,Furniture,Chairs,457.57,2,0.20,51.48
+"Standard Class",Consumer,"United States",Edmond,Oklahoma,73034,Central,"Office Supplies",Labels,14.62,2,0.00,6.87
+"Standard Class",Consumer,"United States",Edmond,Oklahoma,73034,Central,Technology,Phones,944.93,7,0.00,236.23
+"First Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Paper,5.98,1,0.00,2.69
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Accessories,54.38,2,0.20,1.36
+"Standard Class",Consumer,"United States",Carlsbad,"New Mexico",88220,West,"Office Supplies",Envelopes,28.40,5,0.00,13.35
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Binders,27.68,2,0.20,9.69
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Art,9.94,3,0.20,2.73
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,Technology,Machines,8159.95,8,0.40,-1359.99
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Storage,275.93,3,0.20,-58.63
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,Furniture,Chairs,1740.06,9,0.30,-24.86
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Art,32.06,6,0.20,6.81
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Appliances,177.98,5,0.80,-453.85
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,Technology,Phones,143.98,3,0.20,9.00
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,20.94,3,0.00,9.84
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,110.96,2,0.00,53.26
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Chairs,340.14,7,0.20,21.26
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Appliances,52.45,2,0.80,-131.12
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Labels,20.16,4,0.20,6.55
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,"Office Supplies",Appliances,97.26,4,0.80,-243.16
+"Second Class",Consumer,"United States",Newark,Ohio,43055,East,Furniture,Chairs,396.80,7,0.30,-11.34
+"Second Class",Consumer,"United States",Newark,Ohio,43055,East,"Office Supplies",Supplies,15.88,5,0.20,-3.77
+"Standard Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Art,3.28,1,0.00,1.41
+"Second Class",Corporate,"United States",Decatur,Illinois,62521,Central,"Office Supplies",Storage,24.82,2,0.20,1.86
+"Second Class",Corporate,"United States",Decatur,Illinois,62521,Central,Technology,Accessories,408.74,7,0.20,76.64
+"Second Class","Home Office","United States",Monroe,Louisiana,71203,South,Technology,Phones,503.96,4,0.00,131.03
+"Second Class","Home Office","United States",Monroe,Louisiana,71203,South,Technology,Phones,149.95,5,0.00,41.99
+"Second Class","Home Office","United States",Monroe,Louisiana,71203,South,Technology,Accessories,29.00,2,0.00,7.25
+"Standard Class",Consumer,"United States",Fairfield,Connecticut,6824,East,"Office Supplies",Binders,7.16,2,0.00,3.44
+"Standard Class","Home Office","United States","Los Angeles",California,90032,West,Technology,Accessories,176.80,8,0.00,22.98
+"Standard Class",Corporate,"United States","Grand Prairie",Texas,75051,Central,"Office Supplies",Storage,37.22,3,0.20,3.72
+"Standard Class",Corporate,"United States","Grand Prairie",Texas,75051,Central,"Office Supplies",Paper,20.02,3,0.20,6.26
+"First Class","Home Office","United States","New York City","New York",10035,East,Furniture,Bookcases,899.14,4,0.20,112.39
+"First Class","Home Office","United States","New York City","New York",10035,East,Technology,Phones,71.76,6,0.00,20.09
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Paper,51.84,8,0.00,24.88
+"First Class","Home Office","United States","New York City","New York",10035,East,Furniture,Bookcases,626.35,3,0.20,46.98
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Art,19.90,5,0.00,6.57
+"Standard Class",Corporate,"United States",Redlands,California,92374,West,"Office Supplies",Envelopes,14.28,7,0.00,6.71
+"Standard Class",Consumer,"United States",Hamilton,Ohio,45011,East,"Office Supplies",Art,7.41,2,0.20,1.20
+"Standard Class",Consumer,"United States",Hamilton,Ohio,45011,East,"Office Supplies",Art,6.05,3,0.20,1.59
+"Standard Class","Home Office","United States",Westfield,"New Jersey",7090,East,"Office Supplies",Storage,46.26,3,0.00,12.03
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Binders,2.95,2,0.70,-2.26
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,16.06,3,0.20,5.82
+"Standard Class",Consumer,"United States",Akron,Ohio,44312,East,"Office Supplies",Paper,21.74,3,0.20,6.80
+"First Class",Consumer,"United States",Denver,Colorado,80219,West,Furniture,Tables,218.75,2,0.50,-161.88
+"First Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Appliances,2.60,1,0.20,0.29
+"Second Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Appliances,66.28,2,0.80,-178.97
+"Standard Class",Corporate,"United States",Franklin,Tennessee,37064,South,Furniture,Furnishings,35.17,7,0.20,9.67
+"Standard Class",Consumer,"United States",Whittier,California,90604,West,Technology,Phones,444.77,4,0.20,44.48
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Storage,83.92,4,0.00,5.87
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,Technology,Phones,131.98,2,0.00,35.63
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Binders,15.92,4,0.00,7.48
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Fasteners,52.29,9,0.00,16.21
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Storage,91.99,1,0.00,3.68
+"Second Class",Corporate,"United States",Dallas,Texas,75220,Central,Technology,Accessories,20.80,2,0.20,6.50
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,"Office Supplies",Labels,23.68,2,0.20,8.88
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Furniture,Bookcases,452.45,5,0.50,-244.32
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Technology,Phones,62.98,3,0.40,-14.70
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Technology,Machines,1188.00,9,0.70,-950.40
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Technology,Accessories,89.58,2,0.20,4.48
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Storage,93.06,6,0.00,26.06
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,302.38,3,0.20,22.68
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Fasteners,5.58,2,0.20,1.81
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Paper,22.70,6,0.20,8.23
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Binders,19.78,4,0.70,-13.84
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,Furniture,Furnishings,72.70,4,0.20,19.08
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,Technology,Machines,479.99,4,0.70,-383.99
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Art,27.17,2,0.20,2.72
+"Standard Class",Corporate,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Art,2.20,1,0.00,0.97
+"Standard Class",Corporate,"United States",Detroit,Michigan,48227,Central,Furniture,Tables,622.45,5,0.00,136.94
+"Standard Class",Corporate,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Storage,21.98,1,0.00,0.22
+"Standard Class",Consumer,"United States",Columbia,Tennessee,38401,South,Furniture,Chairs,161.57,2,0.20,-28.27
+"Standard Class",Consumer,"United States",Columbia,Tennessee,38401,South,Furniture,Chairs,389.70,8,0.20,43.84
+"Standard Class",Corporate,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Binders,18.65,7,0.70,-12.43
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Furniture,Tables,233.86,2,0.45,-102.05
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Furniture,Tables,620.61,3,0.45,-248.25
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,"Office Supplies",Binders,5.33,2,0.70,-3.55
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Furniture,Furnishings,258.07,3,0.20,0.00
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Technology,Accessories,617.98,3,0.20,-7.72
+"Standard Class",Corporate,"United States","Santa Clara",California,95051,West,"Office Supplies",Paper,10.56,2,0.00,4.75
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Paper,25.92,5,0.20,9.40
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,419.68,5,0.60,-356.73
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,11.69,3,0.60,-4.68
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Technology,Phones,31.98,2,0.20,11.19
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Tables,177.23,5,0.50,-120.51
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,4.04,3,0.60,-2.83
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Art,7.41,2,0.20,1.20
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,Furniture,Chairs,2001.86,7,0.00,580.54
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Storage,166.72,2,0.00,41.68
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Paper,47.88,6,0.00,23.94
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Appliances,1503.25,5,0.00,496.07
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Paper,25.92,4,0.00,12.44
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,Furniture,Chairs,321.57,2,0.20,28.14
+"Standard Class",Consumer,"United States","San Diego",California,92037,West,"Office Supplies",Paper,7.61,1,0.00,3.58
+"Standard Class",Consumer,"United States","San Diego",California,92037,West,Technology,Accessories,3347.37,13,0.00,636.00
+"First Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Storage,80.58,6,0.00,22.56
+"First Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Envelopes,361.92,4,0.00,162.86
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,Furniture,Furnishings,12.13,9,0.60,-8.49
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Storage,82.37,2,0.20,-19.56
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Storage,53.92,5,0.20,4.04
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,Technology,Phones,647.90,6,0.20,56.69
+"Second Class",Consumer,"United States","New York City","New York",10009,East,Technology,Accessories,20.37,3,0.00,6.93
+"Second Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Storage,221.55,3,0.00,6.65
+"Second Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,17.52,5,0.20,6.13
+"Standard Class",Corporate,"United States",Pasadena,Texas,77506,Central,"Office Supplies",Appliances,1.62,2,0.80,-4.47
+"Second Class",Corporate,"United States",Houston,Texas,77036,Central,Technology,Machines,3059.98,3,0.40,-510.00
+"Second Class",Corporate,"United States",Houston,Texas,77036,Central,Technology,Machines,2519.96,7,0.40,-252.00
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,Technology,Phones,328.22,4,0.20,28.72
+"Standard Class",Consumer,"United States",Brentwood,California,94513,West,Technology,Accessories,79.90,2,0.00,35.16
+"Standard Class",Corporate,"United States","Chapel Hill","North Carolina",27514,South,"Office Supplies",Art,14.02,3,0.20,4.73
+"Standard Class",Consumer,"United States",Morristown,"New Jersey",7960,East,"Office Supplies",Fasteners,7.56,6,0.00,0.30
+"Standard Class",Corporate,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Storage,37.21,1,0.20,-7.44
+"Standard Class",Corporate,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Envelopes,57.58,3,0.20,21.59
+"Second Class",Corporate,"United States","San Francisco",California,94110,West,"Office Supplies",Storage,725.84,4,0.00,210.49
+"First Class",Consumer,"United States","San Francisco",California,94109,West,Technology,Accessories,209.93,7,0.00,92.37
+"First Class",Consumer,"United States","San Francisco",California,94109,West,Furniture,Furnishings,5.28,3,0.00,2.32
+"First Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Binders,10.92,3,0.20,4.10
+"First Class",Corporate,"United States",Inglewood,California,90301,West,"Office Supplies",Paper,8.82,2,0.00,4.06
+"First Class",Corporate,"United States",Inglewood,California,90301,West,"Office Supplies",Art,5.98,1,0.00,1.55
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,11.65,2,0.20,4.08
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,18.18,4,0.20,5.91
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Storage,59.71,6,0.20,5.97
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Labels,24.84,3,0.20,8.69
+"Second Class",Consumer,"United States",Houston,Texas,77070,Central,"Office Supplies",Binders,2.08,5,0.80,-3.43
+"Second Class",Consumer,"United States",Houston,Texas,77070,Central,Technology,Phones,1114.40,7,0.20,376.11
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Tables,1038.84,5,0.20,51.94
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,"Office Supplies",Paper,141.76,5,0.20,47.84
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,Technology,Accessories,239.80,5,0.20,47.96
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,"Office Supplies",Paper,31.10,6,0.20,10.89
+"Second Class",Corporate,"United States",Tamarac,Florida,33319,South,"Office Supplies",Binders,254.06,7,0.70,-169.37
+"Second Class",Corporate,"United States",Tamarac,Florida,33319,South,"Office Supplies",Appliances,194.53,2,0.20,24.32
+"Second Class",Corporate,"United States",Tamarac,Florida,33319,South,"Office Supplies",Supplies,961.48,5,0.20,-204.31
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,"Office Supplies",Fasteners,19.10,7,0.20,6.68
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,"Office Supplies",Labels,18.50,8,0.20,6.24
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,Technology,Accessories,255.98,2,0.20,54.40
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,Furniture,Bookcases,86.97,3,0.50,-48.70
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,Furniture,Furnishings,300.42,8,0.20,78.86
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,Furniture,Chairs,230.35,3,0.20,20.16
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,Furniture,Furnishings,218.35,3,0.20,-24.56
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,"Office Supplies",Binders,78.60,5,0.70,-62.88
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,"Office Supplies",Fasteners,27.55,3,0.20,9.30
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Paper,32.40,5,0.00,15.55
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Storage,1082.48,8,0.00,10.82
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Paper,56.91,3,0.00,27.32
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,Furniture,Furnishings,77.60,4,0.00,38.02
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Binders,14.28,1,0.00,6.57
+"Standard Class",Consumer,"United States",Chicago,Illinois,60623,Central,Furniture,Tables,219.08,3,0.50,-131.45
+"Second Class",Corporate,"United States","New York City","New York",10024,East,Furniture,Furnishings,26.80,2,0.00,12.86
+"Standard Class",Corporate,"United States",Taylor,Michigan,48180,Central,"Office Supplies",Art,9.84,3,0.00,2.85
+"Standard Class","Home Office","United States",Lakewood,"New Jersey",8701,East,"Office Supplies",Binders,45.48,3,0.00,20.92
+"Standard Class","Home Office","United States",Lakewood,"New Jersey",8701,East,"Office Supplies",Art,289.20,6,0.00,83.87
+"First Class",Consumer,"United States",Arlington,Virginia,22204,South,"Office Supplies",Art,4.89,1,0.00,2.00
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,Furniture,Furnishings,15.14,4,0.20,3.59
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,Furniture,Chairs,466.77,2,0.20,52.51
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,Furniture,Furnishings,15.23,1,0.20,1.71
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,"Office Supplies",Labels,6.26,3,0.20,2.04
+"Standard Class",Corporate,"United States",Hackensack,"New Jersey",7601,East,Furniture,Furnishings,87.54,3,0.00,37.64
+"Standard Class",Corporate,"United States","Saint Petersburg",Florida,33710,South,Technology,Phones,178.38,2,0.20,22.30
+"Standard Class",Corporate,"United States","Saint Petersburg",Florida,33710,South,"Office Supplies",Paper,15.55,3,0.20,5.44
+"First Class",Corporate,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Art,99.14,4,0.20,8.67
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Furniture,Chairs,135.88,1,0.10,24.16
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Technology,Machines,3991.98,2,0.00,1995.99
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Technology,Phones,275.94,6,0.00,80.02
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Technology,Accessories,360.00,4,0.00,129.60
+"Standard Class","Home Office","United States","New York City","New York",10024,East,"Office Supplies",Storage,43.57,1,0.00,13.07
+"Standard Class",Corporate,"United States","Long Beach",California,90805,West,"Office Supplies",Fasteners,7.16,2,0.00,3.58
+"Standard Class",Corporate,"United States",Hesperia,California,92345,West,"Office Supplies",Binders,251.52,6,0.20,81.74
+"Standard Class",Corporate,"United States",Hesperia,California,92345,West,Technology,Accessories,99.99,1,0.00,35.00
+"Second Class",Corporate,"United States",Murfreesboro,Tennessee,37130,South,Furniture,Furnishings,15.99,1,0.20,1.00
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Technology,Phones,290.90,3,0.40,-67.88
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Storage,54.22,2,0.20,3.39
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Furniture,Chairs,786.74,4,0.30,-258.50
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Labels,100.24,10,0.20,33.83
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Binders,37.76,6,0.70,-27.69
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Phones,82.80,2,0.40,-20.70
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,20.72,2,0.70,-13.82
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,4.90,3,0.70,-3.43
+"Second Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Binders,4.75,1,0.20,1.60
+"Second Class",Consumer,"United States","Los Angeles",California,90045,West,Technology,Copiers,959.98,2,0.20,335.99
+"Second Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Binders,14.37,4,0.20,4.49
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,7.71,2,0.20,2.80
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,Furniture,Tables,698.35,3,0.20,-17.46
+"Second Class",Consumer,"United States",Layton,Utah,84041,West,"Office Supplies",Fasteners,4.96,4,0.00,2.33
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Art,17.86,4,0.20,1.12
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,509.97,10,0.70,-407.98
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Fasteners,30.99,13,0.20,10.07
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Technology,Phones,71.93,12,0.40,8.39
+"Standard Class",Consumer,"United States",Austin,Texas,78745,Central,"Office Supplies",Storage,88.80,4,0.20,-2.22
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,Technology,Phones,47.98,3,0.20,4.80
+"Standard Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Art,7.56,3,0.00,3.10
+"Standard Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Paper,24.56,2,0.00,11.54
+"Standard Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Art,12.96,2,0.00,4.15
+"First Class","Home Office","United States","New York City","New York",10009,East,Technology,Accessories,6.79,1,0.00,2.31
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Paper,24.56,2,0.00,11.54
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Binders,3.05,1,0.20,1.07
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Paper,49.12,4,0.00,23.09
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Binders,4355.17,4,0.20,1415.43
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Bookcases,388.70,6,0.20,-4.86
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Envelopes,8.26,2,0.00,3.80
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Art,17.04,4,0.00,6.99
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Paper,34.40,5,0.00,15.82
+"Standard Class",Corporate,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Paper,36.24,5,0.20,11.33
+"First Class",Corporate,"United States",Columbus,Georgia,31907,South,"Office Supplies",Appliances,647.84,8,0.00,168.44
+"First Class",Corporate,"United States",Columbus,Georgia,31907,South,"Office Supplies",Labels,20.70,2,0.00,9.94
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Labels,20.70,2,0.00,9.94
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Furniture,Chairs,488.65,3,0.10,86.87
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Art,5.56,2,0.00,1.45
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Furniture,Furnishings,47.12,8,0.00,20.73
+"Standard Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Storage,211.96,4,0.00,8.48
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,"Office Supplies",Binders,23.20,4,0.00,10.44
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,"Office Supplies",Supplies,7.36,2,0.00,0.15
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,"Office Supplies",Storage,104.79,7,0.00,29.34
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,Furniture,Bookcases,1043.92,4,0.00,271.42
+"Standard Class",Consumer,"United States",Harlingen,Texas,78550,Central,"Office Supplies",Paper,25.92,5,0.20,9.40
+"Standard Class",Consumer,"United States",Harlingen,Texas,78550,Central,"Office Supplies",Storage,53.42,3,0.20,4.67
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,"Office Supplies",Binders,8.16,5,0.70,-5.71
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,Technology,Accessories,1023.94,8,0.20,179.19
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,"Office Supplies",Art,9.24,1,0.20,0.92
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,Technology,Accessories,479.04,10,0.20,-29.94
+"First Class",Corporate,"United States",Quincy,Illinois,62301,Central,"Office Supplies",Paper,99.14,4,0.20,30.98
+"Standard Class",Corporate,"United States",Franklin,Massachusetts,2038,East,Furniture,Tables,1488.42,7,0.30,-297.68
+"Standard Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Appliances,8.65,3,0.80,-20.33
+"Standard Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Storage,23.83,3,0.20,2.68
+"Standard Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Binders,12.18,4,0.80,-18.87
+"First Class",Corporate,"United States","San Francisco",California,94109,West,"Office Supplies",Paper,50.96,7,0.00,25.48
+"First Class",Corporate,"United States","San Francisco",California,94109,West,"Office Supplies",Binders,49.54,3,0.20,17.34
+"Second Class",Corporate,"United States",Taylor,Michigan,48180,Central,Technology,Accessories,41.90,2,0.00,8.80
+"Standard Class",Consumer,"United States","Pembroke Pines",Florida,33024,South,Furniture,Tables,375.46,3,0.45,-157.01
+"Standard Class",Consumer,"United States","Pembroke Pines",Florida,33024,South,Technology,Accessories,83.98,3,0.20,-1.05
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Technology,Machines,482.34,4,0.70,-337.64
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,2.96,1,0.20,0.78
+"First Class",Consumer,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Art,2.62,1,0.20,0.43
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,23.36,4,0.20,7.88
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Accessories,39.98,2,0.00,13.59
+"Second Class",Consumer,"United States","Des Moines",Washington,98198,West,Technology,Phones,246.38,2,0.20,27.72
+"Second Class",Consumer,"United States","Des Moines",Washington,98198,West,Technology,Copiers,1799.97,3,0.00,701.99
+"Second Class",Corporate,"United States",Peoria,Illinois,61604,Central,"Office Supplies",Binders,12.46,3,0.80,-20.56
+"Standard Class","Home Office","United States","Las Vegas",Nevada,89115,West,"Office Supplies",Binders,75.79,3,0.20,25.58
+"Second Class",Corporate,"United States",Warwick,"Rhode Island",2886,East,"Office Supplies",Storage,49.96,2,0.00,9.49
+"Second Class",Corporate,"United States",Warwick,"Rhode Island",2886,East,"Office Supplies",Paper,12.96,2,0.00,6.22
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,"Office Supplies",Supplies,70.12,4,0.00,21.04
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,"Office Supplies",Storage,35.95,3,0.20,3.60
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,Furniture,Bookcases,2396.27,4,0.32,-317.15
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,"Office Supplies",Storage,131.14,4,0.20,-32.78
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,Technology,Accessories,57.58,2,0.20,0.72
+"First Class",Consumer,"United States",Miami,Florida,33180,South,"Office Supplies",Paper,9.57,2,0.20,3.47
+"Standard Class",Corporate,"United States",Wilmington,"North Carolina",28403,South,"Office Supplies",Art,39.07,6,0.20,9.77
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Appliances,35.91,3,0.00,9.70
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,179.95,5,0.00,37.79
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Copiers,1199.98,3,0.20,434.99
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,27.15,5,0.00,13.30
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Tables,1004.02,7,0.20,-112.95
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,9.68,1,0.00,4.65
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Labels,28.35,9,0.00,13.61
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,55.98,1,0.00,27.43
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Bookcases,1336.83,13,0.15,31.45
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Chairs,113.57,2,0.20,-18.45
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,139.86,7,0.00,65.73
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,Furniture,Chairs,307.14,4,0.20,26.87
+"Standard Class",Consumer,"United States","Huntington Beach",California,92646,West,"Office Supplies",Art,95.92,8,0.00,25.90
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Chairs,383.80,5,0.20,38.38
+"Standard Class",Corporate,"United States",Richmond,Kentucky,40475,South,"Office Supplies",Paper,5.78,1,0.00,2.83
+"Standard Class",Corporate,"United States","Los Angeles",California,90045,West,"Office Supplies",Art,9.32,4,0.00,2.70
+"Standard Class",Corporate,"United States","Los Angeles",California,90045,West,"Office Supplies",Envelopes,15.25,1,0.00,7.02
+"First Class",Consumer,"United States",Louisville,Colorado,80027,West,Technology,Accessories,196.75,6,0.20,56.57
+"Standard Class",Corporate,"United States",Lawrence,Massachusetts,1841,East,Furniture,Furnishings,56.56,4,0.00,14.71
+"Standard Class",Corporate,"United States",Lawrence,Massachusetts,1841,East,"Office Supplies",Storage,32.70,3,0.00,8.50
+"Second Class",Consumer,"United States",Jackson,Mississippi,39212,South,Furniture,Chairs,866.40,4,0.00,225.26
+"Second Class",Corporate,"United States",Canton,Michigan,48187,Central,Furniture,Furnishings,28.40,2,0.00,11.08
+"Second Class",Corporate,"United States",Canton,Michigan,48187,Central,"Office Supplies",Binders,287.92,8,0.00,138.20
+"First Class","Home Office","United States","New Rochelle","New York",10801,East,Technology,Machines,69.99,1,0.00,30.10
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Art,6.67,6,0.20,0.50
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,"Office Supplies",Binders,189.59,2,0.70,-145.35
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,Technology,Accessories,408.74,7,0.20,76.64
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,Technology,Accessories,291.96,5,0.20,54.74
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,"Office Supplies",Storage,4.77,2,0.20,-0.77
+"First Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Storage,714.30,5,0.00,207.15
+"Standard Class",Consumer,"United States",Jacksonville,Florida,32216,South,"Office Supplies",Binders,4.81,2,0.70,-3.69
+"Standard Class",Consumer,"United States",Jacksonville,Florida,32216,South,Technology,Accessories,247.80,5,0.20,-18.59
+"Second Class","Home Office","United States",Chicago,Illinois,60623,Central,Technology,Machines,1007.98,3,0.30,43.20
+"Second Class","Home Office","United States",Chicago,Illinois,60623,Central,"Office Supplies",Paper,313.49,7,0.20,113.64
+"Standard Class",Corporate,"United States",Houston,Texas,77070,Central,"Office Supplies",Paper,31.87,8,0.20,11.55
+"Second Class",Corporate,"United States","New York City","New York",10024,East,Furniture,Chairs,207.85,3,0.10,2.31
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,Furniture,Furnishings,12.22,1,0.00,3.67
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Storage,194.94,3,0.00,23.39
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Storage,70.95,3,0.00,20.58
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Paper,91.36,4,0.00,42.03
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,Furniture,Chairs,242.94,3,0.00,29.15
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Labels,22.05,7,0.00,10.58
+"Second Class",Consumer,"United States",Columbus,Indiana,47201,Central,Furniture,Furnishings,2.91,1,0.00,1.37
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,59.52,3,0.00,15.48
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Storage,161.94,3,0.00,9.72
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,263.88,6,0.00,71.25
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,30.48,3,0.00,7.92
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,9.84,3,0.00,2.85
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,Technology,Phones,35.12,4,0.00,9.13
+"Standard Class",Corporate,"United States",Akron,Ohio,44312,East,Furniture,Tables,284.36,2,0.40,-75.83
+"Standard Class",Corporate,"United States",Akron,Ohio,44312,East,"Office Supplies",Storage,665.41,2,0.20,66.54
+"Standard Class",Corporate,"United States",Norman,Oklahoma,73071,Central,Technology,Accessories,63.88,4,0.00,24.91
+"Standard Class",Consumer,"United States",Concord,California,94521,West,Furniture,Chairs,129.57,2,0.20,-24.29
+"Standard Class",Consumer,"United States",Decatur,Illinois,62521,Central,Furniture,Chairs,747.56,3,0.30,-96.11
+"Standard Class",Consumer,"United States",Decatur,Illinois,62521,Central,"Office Supplies",Envelopes,8.93,2,0.20,3.35
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Appliances,103.92,4,0.00,36.37
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,Technology,Accessories,899.91,9,0.00,377.96
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Binders,51.31,3,0.20,18.60
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,Furniture,Furnishings,23.56,5,0.20,7.07
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,Furniture,Tables,1272.63,6,0.50,-814.48
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,"Office Supplies",Binders,28.49,5,0.70,-20.89
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,"Office Supplies",Supplies,185.38,2,0.20,-34.76
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,"Office Supplies",Appliances,78.27,2,0.20,5.87
+"Standard Class","Home Office","United States","Park Ridge",Illinois,60068,Central,Furniture,Furnishings,254.74,7,0.60,-312.06
+"Standard Class",Corporate,"United States",Amarillo,Texas,79109,Central,Furniture,Bookcases,205.33,2,0.32,-36.24
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Binders,4.79,3,0.80,-7.90
+"Standard Class",Corporate,"United States",Lindenhurst,"New York",11757,East,"Office Supplies",Paper,55.48,1,0.00,26.63
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Storage,340.92,3,0.00,3.41
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Bookcases,222.67,2,0.15,10.48
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Phones,703.97,4,0.20,88.00
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Storage,92.52,6,0.00,24.98
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,62.65,7,0.00,28.82
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,94.85,5,0.00,45.53
+"Standard Class",Corporate,"United States","Los Angeles",California,90008,West,Technology,Phones,95.76,6,0.20,7.18
+"Standard Class",Consumer,"United States",Troy,"New York",12180,East,Furniture,Furnishings,40.20,3,0.00,19.30
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Art,14.70,5,0.00,6.62
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Storage,704.25,5,0.00,84.51
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Technology,Accessories,9.09,3,0.00,1.91
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Art,5.96,2,0.00,1.67
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,Technology,Accessories,159.98,2,0.00,57.59
+"First Class","Home Office","United States","Los Angeles",California,90045,West,"Office Supplies",Labels,29.60,2,0.00,14.80
+"First Class","Home Office","United States","Los Angeles",California,90045,West,Furniture,Bookcases,514.17,5,0.15,-30.25
+"First Class","Home Office","United States","Los Angeles",California,90045,West,Technology,Phones,279.96,5,0.20,17.50
+"First Class",Consumer,"United States",Chicago,Illinois,60610,Central,Technology,Phones,2735.95,6,0.20,341.99
+"Second Class","Home Office","United States",Huntsville,Texas,77340,Central,Technology,Phones,7.99,1,0.20,0.60
+"Second Class","Home Office","United States",Huntsville,Texas,77340,Central,Technology,Accessories,63.98,2,0.20,10.40
+"Second Class","Home Office","United States",Huntsville,Texas,77340,Central,"Office Supplies",Art,70.37,2,0.20,6.16
+"Standard Class",Consumer,"United States",Rochester,"New York",14609,East,"Office Supplies",Storage,449.15,5,0.00,8.98
+"Standard Class",Consumer,"United States",Rochester,"New York",14609,East,"Office Supplies",Envelopes,11.07,3,0.00,5.09
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,Technology,Accessories,93.98,2,0.00,13.16
+"Second Class",Consumer,"United States",Memphis,Tennessee,38109,South,Furniture,Tables,189.88,3,0.40,-94.94
+"Standard Class",Consumer,"United States",Fayetteville,Arkansas,72701,South,"Office Supplies",Envelopes,105.42,2,0.00,51.66
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,"Office Supplies",Binders,119.62,8,0.20,40.37
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,Furniture,Furnishings,255.76,4,0.00,81.84
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,Furniture,Chairs,241.57,2,0.20,18.12
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,Furniture,Furnishings,69.30,9,0.00,22.87
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Binders,22.62,2,0.70,-15.08
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Binders,14.95,2,0.70,-11.96
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,Furniture,Chairs,801.57,2,0.20,50.10
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Binders,2.38,3,0.70,-1.90
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Paper,32.79,1,0.20,11.89
+"Second Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Binders,15.92,5,0.20,5.37
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Art,2.74,1,0.00,0.74
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Art,8.34,3,0.00,2.17
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Storage,46.74,3,0.00,11.69
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Binders,6354.95,5,0.00,3177.48
+"First Class",Consumer,"United States",Gladstone,Missouri,64118,Central,Furniture,Furnishings,126.30,3,0.00,40.42
+"First Class",Consumer,"United States",Gladstone,Missouri,64118,Central,Technology,Accessories,38.04,2,0.00,12.17
+"First Class",Consumer,"United States",Newark,Ohio,43055,East,"Office Supplies",Art,7.15,3,0.20,0.72
+"Standard Class",Consumer,"United States","Los Angeles",California,90049,West,"Office Supplies",Art,6.63,3,0.00,1.79
+"Standard Class",Consumer,"United States","Los Angeles",California,90049,West,"Office Supplies",Art,5.88,2,0.00,1.71
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,Technology,Copiers,2999.95,5,0.00,1379.98
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,"Office Supplies",Storage,51.45,3,0.00,13.89
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,"Office Supplies",Paper,11.96,2,0.00,5.38
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,"Office Supplies",Storage,1126.02,3,0.00,56.30
+"Standard Class",Consumer,"United States",Houston,Texas,77041,Central,Technology,Accessories,18.39,1,0.20,5.29
+"Standard Class",Consumer,"United States",Houston,Texas,77041,Central,"Office Supplies",Storage,129.57,2,0.20,-25.91
+"Standard Class",Consumer,"United States",Houston,Texas,77041,Central,"Office Supplies",Binders,14.11,9,0.80,-21.17
+"First Class",Corporate,"United States",Detroit,Michigan,48234,Central,Furniture,Tables,210.98,2,0.00,21.10
+"First Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,55.18,3,0.20,-12.41
+"First Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Accessories,66.26,2,0.00,27.17
+"Standard Class",Consumer,"United States",Lawrence,Massachusetts,1841,East,"Office Supplies",Fasteners,22.20,5,0.00,10.43
+"Standard Class","Home Office","United States",Lakeland,Florida,33801,South,Furniture,Chairs,683.95,3,0.20,42.75
+"Standard Class","Home Office","United States",Lakeland,Florida,33801,South,Furniture,Furnishings,45.70,3,0.20,5.14
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Storage,36.34,3,0.20,-7.27
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Supplies,666.25,1,0.20,-149.91
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Envelopes,52.51,6,0.20,19.69
+"Second Class",Corporate,"United States","Los Angeles",California,90036,West,Furniture,Chairs,190.72,1,0.20,11.92
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Furniture,Furnishings,47.94,3,0.00,2.40
+"Second Class",Consumer,"United States",Montgomery,Alabama,36116,South,Technology,Phones,979.95,5,0.00,274.39
+"Second Class",Consumer,"United States",Montgomery,Alabama,36116,South,"Office Supplies",Binders,22.75,5,0.00,11.38
+"Standard Class",Consumer,"United States",Mesa,Arizona,85204,West,"Office Supplies",Storage,16.77,2,0.20,1.47
+"Second Class",Consumer,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Binders,42.62,7,0.80,-68.19
+"Standard Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Binders,10.75,4,0.20,3.36
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,"Office Supplies",Appliances,152.94,3,0.00,41.29
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Chairs,283.92,4,0.00,70.98
+"First Class",Consumer,"United States","Green Bay",Wisconsin,54302,Central,Technology,Accessories,468.90,6,0.00,206.32
+"First Class",Corporate,"United States",Tucson,Arizona,85705,West,Technology,Phones,380.86,8,0.20,38.09
+"Standard Class",Consumer,"United States",Springfield,Ohio,45503,East,"Office Supplies",Storage,646.78,9,0.20,-145.52
+"Standard Class",Consumer,"United States","Fort Worth",Texas,76106,Central,Technology,Accessories,58.11,2,0.20,7.26
+"Standard Class",Consumer,"United States","Fort Worth",Texas,76106,Central,Technology,Phones,100.79,1,0.20,6.30
+"Standard Class",Consumer,"United States","Fort Worth",Texas,76106,Central,Furniture,Furnishings,66.11,4,0.60,-84.29
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Binders,41.28,6,0.20,13.93
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Paper,13.36,2,0.00,6.41
+"Second Class",Corporate,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Storage,250.27,9,0.20,15.64
+"Second Class",Corporate,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Binders,11.36,3,0.80,-17.05
+"Second Class",Corporate,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Supplies,8.72,5,0.20,-1.74
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Chairs,1121.57,2,0.20,0.00
+"First Class",Consumer,"United States",Jacksonville,Florida,32216,South,Furniture,Furnishings,34.50,1,0.20,6.04
+"Standard Class",Consumer,"United States",Houston,Texas,77070,Central,"Office Supplies",Fasteners,10.82,3,0.20,2.57
+"Second Class",Corporate,"United States",Anaheim,California,92804,West,"Office Supplies",Storage,1295.78,2,0.00,310.99
+"Second Class",Consumer,"United States",Wilmington,"North Carolina",28403,South,"Office Supplies",Art,19.46,4,0.20,3.40
+"Standard Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Labels,20.70,2,0.00,9.94
+"Standard Class",Consumer,"United States","Los Angeles",California,90045,West,Furniture,Tables,1335.68,4,0.20,-217.05
+"Standard Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Paper,32.40,5,0.00,15.55
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Furnishings,42.60,3,0.00,16.61
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Binders,84.06,7,0.20,27.32
+"Second Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Appliances,13.00,5,0.20,1.30
+"Second Class",Consumer,"United States",Tampa,Florida,33614,South,Furniture,Furnishings,13.13,3,0.20,3.77
+"First Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Fasteners,3.96,2,0.00,0.00
+"First Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Labels,2.61,1,0.00,1.20
+"First Class",Consumer,"United States","Los Angeles",California,90008,West,Technology,Phones,374.38,3,0.20,46.80
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,91.84,8,0.00,45.00
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Binders,81.09,7,0.20,27.37
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,19.44,3,0.00,9.33
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,Furniture,Chairs,451.15,3,0.20,0.00
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Labels,72.45,7,0.00,34.78
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Fasteners,13.96,4,0.00,6.42
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Binders,33.26,7,0.20,11.23
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,Technology,Phones,14.85,3,0.00,4.01
+"Standard Class",Consumer,"United States",Marysville,Washington,98270,West,"Office Supplies",Art,8.82,3,0.00,2.38
+"Second Class",Consumer,"United States","Long Beach",California,90805,West,"Office Supplies",Paper,160.72,14,0.00,78.75
+"Second Class",Consumer,"United States","Long Beach",California,90805,West,"Office Supplies",Paper,19.92,4,0.00,9.76
+"Second Class",Consumer,"United States","Long Beach",California,90805,West,"Office Supplies",Supplies,7.30,2,0.00,2.19
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Storage,69.71,2,0.20,8.71
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,8.79,1,0.60,-5.71
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Supplies,51.52,4,0.00,1.55
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,470.38,3,0.20,52.92
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,105.58,2,0.20,9.24
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Appliances,31.15,3,0.20,3.50
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Binders,6.78,7,0.70,-4.75
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,406.37,4,0.20,30.48
+"Standard Class",Consumer,"United States",Richmond,Kentucky,40475,South,Furniture,Chairs,70.98,1,0.00,4.97
+"Standard Class",Consumer,"United States",Richmond,Kentucky,40475,South,"Office Supplies",Labels,294.93,3,0.00,144.52
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,Technology,Phones,84.78,2,0.20,-20.14
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,"Office Supplies",Paper,20.74,4,0.20,7.26
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,"Office Supplies",Binders,16.82,3,0.70,-12.90
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,"Office Supplies",Paper,10.37,2,0.20,3.63
+"Standard Class",Consumer,"United States",Laredo,Texas,78041,Central,"Office Supplies",Art,9.34,2,0.20,1.17
+"Standard Class",Consumer,"United States",Laredo,Texas,78041,Central,Technology,Accessories,31.20,3,0.20,9.75
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,"Office Supplies",Appliances,76.12,2,0.00,22.07
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Technology,Copiers,1199.98,3,0.20,434.99
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Technology,Phones,445.96,5,0.20,55.75
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Furniture,Furnishings,327.76,8,0.00,91.77
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Supplies,11.63,2,0.20,1.02
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19120,East,Technology,Phones,143.98,3,0.40,-28.80
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19120,East,Technology,Phones,494.38,4,0.40,-115.35
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Supplies,5.84,2,0.20,0.73
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Storage,142.78,1,0.20,17.85
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,Furniture,Furnishings,45.70,3,0.20,5.14
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Binders,7.22,3,0.70,-5.53
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Binders,43.19,4,0.70,-31.67
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Paper,131.90,3,0.20,47.82
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,3.28,2,0.70,-2.63
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Art,21.17,9,0.20,2.38
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Phones,55.19,2,0.40,-10.12
+"First Class",Corporate,"United States",Dallas,Texas,75217,Central,Technology,Phones,369.58,3,0.20,41.58
+"First Class",Corporate,"United States",Dallas,Texas,75217,Central,"Office Supplies",Labels,15.71,4,0.20,5.70
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Paper,8.45,2,0.20,2.64
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19143,East,Technology,Phones,728.95,9,0.40,-157.94
+"Second Class",Consumer,"United States","Grove City",Ohio,43123,East,Technology,Phones,119.94,10,0.40,15.99
+"Second Class",Consumer,"United States","Grove City",Ohio,43123,East,"Office Supplies",Binders,3.65,2,0.70,-2.80
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Furniture,Furnishings,40.48,2,0.00,15.79
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Furniture,Furnishings,9.94,2,0.00,3.08
+"Second Class",Corporate,"United States","New York City","New York",10011,East,"Office Supplies",Binders,107.42,9,0.20,33.57
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Technology,Phones,37.91,1,0.00,10.99
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Furniture,Furnishings,88.02,3,0.00,27.29
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Binders,8.69,5,0.80,-14.77
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,Furniture,Chairs,301.96,2,0.00,87.57
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,"Office Supplies",Appliances,555.21,5,0.10,178.90
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,"Office Supplies",Storage,523.48,4,0.00,130.87
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,"Office Supplies",Art,161.82,9,0.00,46.93
+"Standard Class","Home Office","United States","New York City","New York",10009,East,Furniture,Furnishings,35.56,7,0.00,12.09
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Appliances,97.16,2,0.00,28.18
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,15.24,5,0.20,5.14
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Paper,13.23,3,0.00,6.09
+"Second Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Storage,243.38,3,0.20,-51.72
+"Second Class",Consumer,"United States",Aurora,Colorado,80013,West,Technology,Accessories,119.80,5,0.20,29.95
+"Second Class",Consumer,"United States",Aurora,Colorado,80013,West,Technology,Phones,300.77,4,0.20,30.08
+"Second Class",Consumer,"United States",Miami,Florida,33180,South,Technology,Accessories,17.88,3,0.20,2.46
+"Second Class",Consumer,"United States",Miami,Florida,33180,South,"Office Supplies",Labels,235.94,3,0.20,85.53
+"Second Class",Corporate,"United States","Warner Robins",Georgia,31088,South,Furniture,Chairs,392.94,3,0.00,43.22
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Binders,18.88,3,0.70,-13.85
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Appliances,122.33,3,0.20,12.23
+"Standard Class","Home Office","United States",Vallejo,California,94591,West,Furniture,Furnishings,1049.20,5,0.00,272.79
+"Standard Class","Home Office","United States",Vallejo,California,94591,West,"Office Supplies",Binders,15.42,4,0.20,5.01
+"Standard Class",Corporate,"United States",Minneapolis,Minnesota,55407,Central,Furniture,Furnishings,18.84,3,0.00,6.03
+"Second Class",Consumer,"United States","Mission Viejo",California,92691,West,"Office Supplies",Storage,330.40,2,0.00,85.90
+"Second Class",Consumer,"United States","Mission Viejo",California,92691,West,"Office Supplies",Labels,26.25,7,0.00,12.60
+"Standard Class",Consumer,"United States","Rochester Hills",Michigan,48307,Central,Technology,Accessories,132.52,4,0.00,54.33
+"Standard Class","Home Office","United States",Plainfield,"New Jersey",7060,East,"Office Supplies",Paper,6.48,1,0.00,3.18
+"Standard Class","Home Office","United States",Columbus,Indiana,47201,Central,"Office Supplies",Appliances,209.30,2,0.00,56.51
+"Standard Class",Corporate,"United States","Sierra Vista",Arizona,85635,West,"Office Supplies",Fasteners,31.56,5,0.20,9.86
+"Standard Class",Corporate,"United States","Sierra Vista",Arizona,85635,West,"Office Supplies",Appliances,30.14,2,0.20,3.01
+"Second Class",Corporate,"United States",Vancouver,Washington,98661,West,Furniture,Furnishings,14.80,4,0.00,6.07
+"Second Class",Corporate,"United States",Vancouver,Washington,98661,West,Technology,Phones,302.38,3,0.20,22.68
+"Second Class",Corporate,"United States",Vancouver,Washington,98661,West,Technology,Accessories,316.00,4,0.00,31.60
+"Standard Class","Home Office","United States","New York City","New York",10024,East,"Office Supplies",Paper,379.40,10,0.00,178.32
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,"Office Supplies",Paper,97.82,2,0.00,45.98
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,Technology,Accessories,103.12,8,0.00,10.31
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Appliances,113.55,2,0.20,8.52
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Binders,3.32,2,0.70,-2.65
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Envelopes,134.29,2,0.20,45.32
+"Same Day","Home Office","United States",Aurora,Illinois,60505,Central,Furniture,Chairs,701.37,2,0.30,-50.10
+"Same Day","Home Office","United States",Aurora,Illinois,60505,Central,"Office Supplies",Binders,2.31,2,0.80,-3.46
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,"Office Supplies",Storage,999.43,7,0.20,124.93
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,"Office Supplies",Storage,724.08,14,0.20,-135.77
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,Furniture,Tables,918.79,5,0.30,-118.13
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,"Office Supplies",Binders,2.72,3,0.80,-4.22
+"Standard Class",Corporate,"United States","New York City","New York",10011,East,"Office Supplies",Storage,459.95,5,0.00,18.40
+"Same Day",Consumer,"United States",Louisville,Kentucky,40214,South,"Office Supplies",Fasteners,10.74,3,0.00,5.26
+"Second Class",Corporate,"United States",Dallas,Texas,75081,Central,"Office Supplies",Supplies,23.76,3,0.20,2.08
+"Second Class",Corporate,"United States",Dallas,Texas,75081,Central,"Office Supplies",Paper,85.06,3,0.20,28.71
+"Second Class",Corporate,"United States",Dallas,Texas,75081,Central,Technology,Phones,381.58,3,0.20,28.62
+"First Class",Consumer,"United States",Cleveland,Ohio,44105,East,Furniture,Furnishings,30.36,5,0.20,8.73
+"Standard Class","Home Office","United States",Chicago,Illinois,60653,Central,Furniture,Furnishings,23.98,3,0.60,-14.39
+"Standard Class","Home Office","United States",Chicago,Illinois,60653,Central,Furniture,Tables,108.93,1,0.50,-71.89
+"Standard Class","Home Office","United States",Chicago,Illinois,60653,Central,"Office Supplies",Paper,36.35,8,0.20,11.36
+"Standard Class",Consumer,"United States",Quincy,Illinois,62301,Central,"Office Supplies",Art,19.56,5,0.20,1.71
+"First Class",Consumer,"United States",Columbus,Indiana,47201,Central,"Office Supplies",Appliances,61.44,3,0.00,16.59
+"First Class",Consumer,"United States",Columbus,Indiana,47201,Central,"Office Supplies",Paper,38.90,5,0.00,17.51
+"First Class",Consumer,"United States",Columbus,Indiana,47201,Central,Technology,Accessories,99.39,3,0.00,40.75
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,"Office Supplies",Appliances,2.69,3,0.80,-7.39
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,Technology,Accessories,27.82,3,0.20,4.52
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,Furniture,Furnishings,82.52,3,0.60,-41.26
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,"Office Supplies",Binders,182.99,3,0.80,-320.24
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Binders,14.35,3,0.20,4.66
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Storage,64.96,2,0.00,2.60
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Storage,68.60,4,0.00,18.52
+"Same Day",Corporate,"United States",Burlington,"North Carolina",27217,South,Technology,Machines,7999.98,4,0.50,-3839.99
+"Same Day",Corporate,"United States",Burlington,"North Carolina",27217,South,"Office Supplies",Appliances,167.44,2,0.20,14.65
+"First Class",Consumer,"United States",Jackson,Mississippi,39212,South,Technology,Accessories,479.97,3,0.00,163.19
+"First Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Labels,14.62,2,0.00,6.87
+"First Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Paper,19.44,3,0.00,9.33
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Bookcases,191.98,2,0.20,4.80
+"Second Class",Consumer,"United States",Waynesboro,Virginia,22980,South,Furniture,Furnishings,104.01,1,0.00,14.56
+"Second Class",Consumer,"United States",Waynesboro,Virginia,22980,South,Technology,Phones,284.82,1,0.00,74.05
+"Second Class",Consumer,"United States",Waynesboro,Virginia,22980,South,"Office Supplies",Storage,36.84,3,0.00,10.32
+"Standard Class",Consumer,"United States","Los Angeles",California,90036,West,Technology,Accessories,166.24,1,0.00,24.94
+"Standard Class",Consumer,"United States","Los Angeles",California,90036,West,"Office Supplies",Paper,33.40,5,0.00,16.03
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Art,198.27,8,0.20,17.35
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Labels,47.36,4,0.20,17.76
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Envelopes,200.98,7,0.20,62.81
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Labels,97.70,4,0.20,31.75
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Art,2.70,1,0.20,0.81
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Binders,18.59,2,0.70,-13.63
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Binders,4.90,3,0.70,-3.43
+"Standard Class",Corporate,"United States",Cleveland,Ohio,44105,East,Furniture,Furnishings,15.07,3,0.20,4.14
+"Second Class",Corporate,"United States",Seattle,Washington,98103,West,Furniture,Furnishings,209.88,3,0.00,35.68
+"Standard Class",Consumer,"United States","Long Beach",California,90805,West,Furniture,Tables,369.91,3,0.20,-13.87
+"Standard Class",Corporate,"United States",Cary,"North Carolina",27511,South,"Office Supplies",Paper,10.37,2,0.20,3.63
+"Standard Class",Corporate,"United States",Cary,"North Carolina",27511,South,"Office Supplies",Appliances,166.84,5,0.20,18.77
+"Standard Class",Corporate,"United States",Cary,"North Carolina",27511,South,Technology,Accessories,15.22,1,0.20,2.28
+"First Class",Consumer,"United States","New York City","New York",10035,East,Technology,Accessories,119.96,4,0.00,52.78
+"First Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Bookcases,883.92,5,0.20,-110.49
+"First Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Binders,46.72,8,0.20,15.77
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Paper,55.48,1,0.00,26.63
+"Standard Class",Consumer,"United States","Palm Coast",Florida,32137,South,"Office Supplies",Envelopes,24.45,4,0.20,8.86
+"Standard Class",Corporate,"United States","Mount Vernon","New York",10550,East,"Office Supplies",Appliances,281.34,6,0.00,109.72
+"Standard Class",Corporate,"United States","Mount Vernon","New York",10550,East,Technology,Phones,307.98,2,0.00,89.31
+"Standard Class",Corporate,"United States","Mount Vernon","New York",10550,East,Technology,Accessories,299.97,3,0.00,113.99
+"Second Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Binders,19.92,5,0.20,6.97
+"First Class",Consumer,"United States",Dover,Delaware,19901,East,Furniture,Furnishings,9.94,2,0.00,3.08
+"Standard Class",Consumer,"United States",Newark,Ohio,43055,East,Furniture,Furnishings,103.06,3,0.20,24.48
+"Standard Class","Home Office","United States",Orem,Utah,84057,West,"Office Supplies",Binders,59.81,3,0.20,19.44
+"Standard Class","Home Office","United States",Orem,Utah,84057,West,Furniture,Furnishings,73.32,6,0.00,22.00
+"Standard Class","Home Office","United States","Los Angeles",California,90045,West,"Office Supplies",Paper,146.82,3,0.00,73.41
+"Standard Class",Corporate,"United States",Detroit,Michigan,48205,Central,Furniture,Tables,1652.94,3,0.00,231.41
+"Standard Class",Corporate,"United States",Detroit,Michigan,48205,Central,"Office Supplies",Storage,296.37,3,0.00,80.02
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,129.92,5,0.20,21.11
+"Standard Class",Corporate,"United States",Hialeah,Florida,33012,South,"Office Supplies",Supplies,45.58,7,0.20,5.13
+"Standard Class",Consumer,"United States",Austin,Texas,78745,Central,"Office Supplies",Envelopes,17.57,2,0.20,6.37
+"Standard Class",Consumer,"United States",Austin,Texas,78745,Central,Technology,Phones,55.99,1,0.20,5.60
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,"Office Supplies",Paper,182.72,8,0.00,84.05
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,Furniture,Tables,400.03,2,0.40,-153.35
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,"Office Supplies",Storage,33.63,3,0.00,10.09
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,Furniture,Chairs,542.65,3,0.10,102.50
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,"Office Supplies",Labels,6.30,2,0.00,3.02
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Storage,242.94,3,0.00,9.72
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,Technology,Accessories,179.97,3,0.00,86.39
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Binders,99.70,6,0.20,33.65
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Binders,27.94,4,0.20,9.43
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,Furniture,Bookcases,84.98,1,0.00,18.70
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Binders,18.72,5,0.20,6.55
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,49.98,2,0.00,8.50
+"Standard Class","Home Office","United States",Naperville,Illinois,60540,Central,"Office Supplies",Labels,11.78,3,0.20,4.27
+"Standard Class","Home Office","United States",Naperville,Illinois,60540,Central,"Office Supplies",Storage,272.74,3,0.20,-64.77
+"Standard Class","Home Office","United States",Naperville,Illinois,60540,Central,"Office Supplies",Binders,3.54,2,0.80,-5.49
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Supplies,51.52,5,0.20,-10.95
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Paper,3.53,1,0.20,1.15
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Paper,4.62,1,0.20,1.68
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Supplies,55.17,4,0.20,6.21
+"Same Day",Corporate,"United States","San Diego",California,92105,West,Furniture,Tables,567.12,10,0.20,-28.36
+"Same Day",Corporate,"United States","San Diego",California,92105,West,"Office Supplies",Storage,359.32,4,0.00,7.19
+"Second Class",Consumer,"United States",Evanston,Illinois,60201,Central,Technology,Phones,11.99,1,0.20,0.90
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,"Office Supplies",Binders,58.05,3,0.00,26.70
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,Furniture,Furnishings,157.74,11,0.00,56.79
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,"Office Supplies",Art,56.98,7,0.00,22.79
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,"Office Supplies",Binders,2.88,1,0.00,1.41
+"First Class",Corporate,"United States","San Francisco",California,94110,West,Technology,Copiers,1199.98,3,0.20,374.99
+"Standard Class",Consumer,"United States","Los Angeles",California,90036,West,Furniture,Furnishings,79.92,4,0.00,28.77
+"Standard Class",Corporate,"United States",Jacksonville,Florida,32216,South,Furniture,Tables,383.44,4,0.45,-167.32
+"Standard Class",Consumer,"United States","Cottage Grove",Minnesota,55016,Central,"Office Supplies",Storage,24.56,2,0.00,6.88
+"Standard Class",Consumer,"United States","Cottage Grove",Minnesota,55016,Central,Technology,Accessories,119.80,4,0.00,47.92
+"Standard Class",Corporate,"United States","New York City","New York",10009,East,"Office Supplies",Binders,13.13,3,0.20,4.27
+"Standard Class",Corporate,"United States","Green Bay",Wisconsin,54302,Central,"Office Supplies",Paper,22.72,4,0.00,10.22
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,58.32,9,0.00,27.99
+"Standard Class",Corporate,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Labels,12.39,3,0.00,5.70
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,Technology,Phones,107.98,3,0.40,-27.00
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Envelopes,11.36,2,0.00,5.34
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Envelopes,50.94,3,0.00,25.47
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,Technology,Accessories,646.74,6,0.00,258.70
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Binders,5.64,3,0.00,2.71
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Storage,572.58,6,0.00,34.35
+"Standard Class",Corporate,"United States","Saint Petersburg",Florida,33710,South,Furniture,Furnishings,310.88,2,0.20,23.32
+"Standard Class",Consumer,"United States",Arlington,Virginia,22204,South,Furniture,Chairs,641.96,2,0.00,179.75
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Binders,18.28,2,0.00,9.14
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,Technology,Phones,207.00,3,0.00,51.75
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Binders,32.35,5,0.00,16.18
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Binders,7.71,1,0.00,3.47
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Art,40.30,2,0.00,10.88
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,Furniture,Furnishings,34.58,7,0.00,14.52
+"Standard Class",Consumer,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Art,32.76,7,0.20,3.69
+"First Class","Home Office","United States","San Francisco",California,94110,West,Furniture,Chairs,544.01,3,0.20,40.80
+"First Class","Home Office","United States","San Francisco",California,94110,West,"Office Supplies",Paper,59.94,3,0.00,28.17
+"First Class","Home Office","United States","San Francisco",California,94110,West,"Office Supplies",Paper,23.92,4,0.00,11.72
+"First Class","Home Office","United States","San Francisco",California,94110,West,"Office Supplies",Paper,4.28,1,0.00,1.93
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Binders,32.07,5,0.70,-22.45
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,Technology,Accessories,24.00,2,0.20,-2.70
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,Furniture,Bookcases,35.49,1,0.50,-15.62
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,Technology,Accessories,47.98,2,0.20,0.60
+"Standard Class",Corporate,"United States",Columbia,"South Carolina",29203,South,"Office Supplies",Envelopes,186.69,3,0.00,87.74
+"Second Class",Consumer,"United States",Lancaster,California,93534,West,"Office Supplies",Binders,17.46,2,0.20,5.89
+"Standard Class",Consumer,"United States",Lancaster,California,93534,West,Furniture,Chairs,348.93,2,0.20,34.89
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,"Office Supplies",Binders,143.96,4,0.00,69.10
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,"Office Supplies",Storage,15.42,1,0.00,4.16
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,"Office Supplies",Binders,43.04,8,0.00,21.09
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,Furniture,Chairs,332.94,3,0.00,79.91
+"Same Day",Consumer,"United States",Asheville,"North Carolina",28806,South,Technology,Phones,1363.96,5,0.20,85.25
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Labels,9.96,2,0.00,4.58
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,21.72,4,0.00,10.64
+"Standard Class",Consumer,"United States",Rochester,Minnesota,55901,Central,"Office Supplies",Binders,20.16,7,0.00,9.88
+"First Class",Corporate,"United States",Rochester,"New York",14609,East,"Office Supplies",Paper,132.79,7,0.00,63.74
+"First Class",Corporate,"United States",Rochester,"New York",14609,East,"Office Supplies",Paper,12.96,2,0.00,6.22
+"First Class",Corporate,"United States",Rochester,"New York",14609,East,"Office Supplies",Labels,21.56,7,0.00,10.35
+"Standard Class",Consumer,"United States","Lake Elsinore",California,92530,West,Furniture,Chairs,283.92,5,0.20,17.75
+"First Class",Corporate,"United States","San Diego",California,92105,West,Furniture,Furnishings,22.23,1,0.00,7.34
+"First Class",Corporate,"United States","San Diego",California,92105,West,Technology,Phones,215.97,2,0.20,18.90
+"Second Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Appliances,355.32,9,0.00,99.49
+"Standard Class",Corporate,"United States",Monroe,Louisiana,71203,South,"Office Supplies",Paper,12.96,2,0.00,6.22
+"First Class",Consumer,"United States","San Francisco",California,94122,West,Furniture,Furnishings,18.28,2,0.00,6.22
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Art,43.18,3,0.20,4.32
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,1983.97,4,0.20,248.00
+"First Class",Consumer,"United States",Omaha,Nebraska,68104,Central,Furniture,Furnishings,28.40,2,0.00,11.08
+"First Class",Consumer,"United States",Omaha,Nebraska,68104,Central,Technology,Accessories,149.97,3,0.00,50.99
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,"Office Supplies",Art,11.52,4,0.00,3.23
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,Furniture,Tables,1298.55,5,0.00,311.65
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,"Office Supplies",Appliances,213.92,4,0.00,62.04
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,Technology,Accessories,25.78,2,0.00,2.58
+"Same Day",Consumer,"United States","Santa Ana",California,92704,West,Furniture,Furnishings,18.28,2,0.00,6.22
+"Same Day",Consumer,"United States","Santa Ana",California,92704,West,Technology,Accessories,1399.93,7,0.00,601.97
+"First Class",Corporate,"United States",Milwaukee,Wisconsin,53209,Central,"Office Supplies",Paper,51.84,8,0.00,24.88
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,5.34,1,0.20,1.87
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,41.47,8,0.20,14.52
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,3.17,3,0.70,-2.43
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Chairs,1228.47,5,0.30,0.00
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,31.09,3,0.70,-22.80
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,335.52,4,0.20,117.43
+"Standard Class",Consumer,"United States",Belleville,"New Jersey",7109,East,Technology,Accessories,239.97,3,0.00,71.99
+"Standard Class",Consumer,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Labels,9.82,2,0.00,4.81
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,67.80,4,0.00,4.07
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,167.97,3,0.00,40.31
+"Standard Class",Consumer,"United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Fasteners,35.00,7,0.00,16.80
+"Standard Class",Consumer,"United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Supplies,37.24,4,0.00,10.80
+"Standard Class",Consumer,"United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Envelopes,15.28,2,0.00,7.49
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,Furniture,Chairs,301.96,2,0.00,90.59
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,"Office Supplies",Appliances,180.66,3,0.00,50.58
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,Technology,Phones,191.98,2,0.00,51.83
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,Technology,Phones,65.99,1,0.00,17.16
+"Standard Class",Corporate,"United States",Tampa,Florida,33614,South,"Office Supplies",Art,35.22,2,0.20,2.64
+"Standard Class",Corporate,"United States",Tampa,Florida,33614,South,"Office Supplies",Appliances,23.70,2,0.20,6.52
+"Standard Class",Corporate,"United States",Tampa,Florida,33614,South,Technology,Machines,265.48,1,0.50,-111.50
+"Second Class",Consumer,"United States",Tyler,Texas,75701,Central,"Office Supplies",Binders,51.18,4,0.80,-79.34
+"Standard Class","Home Office","United States",Columbia,Tennessee,38401,South,"Office Supplies",Paper,9.66,2,0.20,3.26
+"Standard Class",Corporate,"United States","Fort Worth",Texas,76106,Central,Technology,Phones,21.07,3,0.20,1.58
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,"Office Supplies",Art,60.45,3,0.00,16.32
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,"Office Supplies",Art,11.52,4,0.00,3.34
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,Furniture,Bookcases,186.05,4,0.20,9.30
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Binders,37.44,4,0.20,11.70
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Binders,26.98,4,0.20,8.77
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Supplies,11.36,2,0.00,3.29
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Labels,14.62,2,0.00,6.87
+"Standard Class",Consumer,"United States",Louisville,Kentucky,40214,South,Technology,Phones,83.72,7,0.00,23.44
+"Standard Class",Consumer,"United States",Louisville,Kentucky,40214,South,Furniture,Chairs,287.94,3,0.00,77.74
+"Standard Class",Consumer,"United States",Lorain,Ohio,44052,East,Furniture,Furnishings,48.90,4,0.20,8.56
+"Standard Class",Corporate,"United States",Linden,"New Jersey",7036,East,Technology,Accessories,115.36,7,0.00,49.60
+"Second Class",Corporate,"United States",Salinas,California,93905,West,"Office Supplies",Art,5.16,2,0.00,1.34
+"Second Class",Corporate,"United States",Salinas,California,93905,West,"Office Supplies",Paper,38.88,6,0.00,18.66
+"Standard Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Art,185.88,6,0.00,50.19
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Furnishings,44.46,2,0.00,14.67
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Storage,242.94,3,0.00,9.72
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Paper,39.96,2,0.00,18.78
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Supplies,102.30,10,0.00,26.60
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Storage,21.36,2,0.00,5.77
+"Standard Class","Home Office","United States","New Brunswick","New Jersey",8901,East,"Office Supplies",Paper,7.61,1,0.00,3.58
+"Standard Class","Home Office","United States","New Brunswick","New Jersey",8901,East,"Office Supplies",Fasteners,7.16,2,0.00,3.58
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Supplies,7.36,2,0.00,0.15
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Art,23.10,2,0.00,10.63
+"Second Class",Corporate,"United States",Jacksonville,Florida,32216,South,Technology,Accessories,191.47,6,0.20,40.69
+"Second Class",Corporate,"United States",Jacksonville,Florida,32216,South,"Office Supplies",Art,5.25,2,0.20,0.59
+"Second Class",Corporate,"United States",Jacksonville,Florida,32216,South,Technology,Phones,59.18,2,0.20,5.18
+"Standard Class",Corporate,"United States",Springfield,Virginia,22153,South,"Office Supplies",Labels,2.89,1,0.00,1.36
+"Standard Class",Corporate,"United States",Springfield,Virginia,22153,South,Furniture,Furnishings,51.94,1,0.00,21.30
+"First Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Labels,15.94,4,0.20,5.18
+"Standard Class",Corporate,"United States",Lancaster,Pennsylvania,17602,East,"Office Supplies",Binders,44.91,6,0.70,-35.93
+"First Class","Home Office","United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Binders,1141.47,5,0.70,-760.98
+"First Class","Home Office","United States",Philadelphia,Pennsylvania,19143,East,Technology,Phones,280.78,3,0.40,-46.80
+"First Class",Consumer,"United States",Concord,"New Hampshire",3301,East,"Office Supplies",Paper,34.44,3,0.00,17.22
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Paper,11.36,2,0.00,5.23
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,106.34,7,0.20,37.22
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Paper,192.16,5,0.20,67.26
+"Standard Class","Home Office","United States",Concord,"New Hampshire",3301,East,Furniture,Furnishings,322.59,3,0.00,64.52
+"Standard Class","Home Office","United States",Concord,"New Hampshire",3301,East,Technology,Accessories,29.99,1,0.00,13.20
+"Standard Class","Home Office","United States",Concord,"New Hampshire",3301,East,Technology,Accessories,371.97,3,0.00,66.95
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Binders,5.89,4,0.70,-4.12
+"Second Class","Home Office","United States","New York City","New York",10024,East,"Office Supplies",Binders,68.47,3,0.20,23.11
+"Second Class","Home Office","United States","New York City","New York",10024,East,Furniture,Chairs,1242.90,5,0.10,262.39
+"Standard Class",Consumer,"United States",Springfield,Virginia,22153,South,"Office Supplies",Storage,30.84,2,0.00,8.33
+"Same Day",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Art,13.48,4,0.00,5.93
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,Furniture,Furnishings,31.40,5,0.00,10.05
+"Standard Class",Consumer,"United States",Rochester,"New York",14609,East,Furniture,Furnishings,17.46,2,0.00,5.94
+"Second Class",Corporate,"United States","Los Angeles",California,90045,West,"Office Supplies",Binders,13.94,3,0.20,4.53
+"Standard Class",Consumer,"United States","San Diego",California,92105,West,"Office Supplies",Storage,83.76,12,0.00,1.68
+"Standard Class","Home Office","United States",Columbia,Maryland,21044,East,"Office Supplies",Binders,37.66,7,0.00,18.45
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Paper,34.68,6,0.00,16.99
+"Standard Class",Consumer,"United States","New Rochelle","New York",10801,East,Technology,Accessories,149.95,5,0.00,15.00
+"Standard Class",Consumer,"United States","New Rochelle","New York",10801,East,"Office Supplies",Binders,51.31,3,0.20,18.60
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,"Office Supplies",Paper,4.54,1,0.00,2.04
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,"Office Supplies",Art,15.92,4,0.00,5.41
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,Technology,Phones,543.92,8,0.00,135.98
+"First Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Storage,155.82,7,0.00,42.07
+"First Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,70.01,3,0.20,24.50
+"Second Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Envelopes,15.65,2,0.20,5.09
+"Standard Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Labels,103.60,7,0.00,51.80
+"Second Class",Corporate,"United States",Auburn,"New York",13021,East,"Office Supplies",Paper,46.96,8,0.00,22.54
+"First Class",Corporate,"United States",Springfield,Ohio,45503,East,"Office Supplies",Binders,8.90,2,0.70,-6.53
+"First Class",Consumer,"United States",Garland,Texas,75043,Central,"Office Supplies",Labels,10.44,5,0.20,3.39
+"First Class",Consumer,"United States",Garland,Texas,75043,Central,"Office Supplies",Binders,18.34,4,0.80,-32.09
+"First Class",Consumer,"United States",Chicago,Illinois,60653,Central,Technology,Phones,323.98,3,0.20,20.25
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Paper,20.04,3,0.00,9.62
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Storage,64.96,2,0.00,2.60
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Paper,12.96,2,0.00,6.22
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Furniture,Bookcases,323.14,4,0.20,12.12
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Phones,90.93,7,0.00,2.73
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,52.78,3,0.20,19.79
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,Technology,Phones,1199.80,4,0.00,323.95
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,Technology,Accessories,1928.78,7,0.00,829.38
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,"Office Supplies",Storage,352.38,2,0.00,81.05
+"Standard Class","Home Office","United States",Norwich,Connecticut,6360,East,Furniture,Furnishings,22.20,6,0.00,9.10
+"First Class",Corporate,"United States",Milwaukee,Wisconsin,53209,Central,Furniture,Furnishings,46.94,1,0.00,19.25
+"First Class",Corporate,"United States",Milwaukee,Wisconsin,53209,Central,Technology,Accessories,143.73,9,0.00,56.05
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,Furniture,Tables,99.92,2,0.30,-18.56
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,Furniture,Chairs,797.94,4,0.30,-57.00
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Binders,8.57,3,0.80,-14.57
+"Standard Class",Corporate,"United States",Dallas,Texas,75220,Central,"Office Supplies",Envelopes,149.35,3,0.20,50.41
+"Standard Class",Corporate,"United States",Dallas,Texas,75220,Central,"Office Supplies",Storage,12.99,1,0.20,-0.81
+"Standard Class",Consumer,"United States",Alexandria,Virginia,22304,South,"Office Supplies",Storage,24.56,2,0.00,6.88
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Accessories,85.14,3,0.00,34.91
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Phones,21.99,1,0.00,10.56
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Appliances,406.60,5,0.00,113.85
+"Standard Class",Corporate,"United States","New York City","New York",10011,East,"Office Supplies",Binders,841.57,2,0.20,294.55
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Paper,15.55,3,0.20,5.44
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Technology,Accessories,252.00,5,0.20,53.55
+"Standard Class","Home Office","United States",Springfield,Virginia,22153,South,"Office Supplies",Art,46.20,4,0.00,12.94
+"Standard Class","Home Office","United States",Springfield,Virginia,22153,South,"Office Supplies",Appliances,28.84,2,0.00,9.52
+"First Class",Consumer,"United States",Toledo,Ohio,43615,East,"Office Supplies",Art,14.59,3,0.20,2.55
+"First Class",Consumer,"United States",Toledo,Ohio,43615,East,"Office Supplies",Art,89.86,3,0.20,21.34
+"First Class",Consumer,"United States",Toledo,Ohio,43615,East,"Office Supplies",Paper,13.87,3,0.20,5.03
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,12.19,3,0.20,4.11
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,45.06,8,0.20,15.21
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Binders,29.72,6,0.70,-21.79
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,15.55,3,0.20,5.44
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Appliances,447.70,2,0.20,33.58
+"First Class",Corporate,"United States",Farmington,"New Mexico",87401,West,Technology,Accessories,159.99,1,0.00,54.40
+"Standard Class",Corporate,"United States",Riverside,California,92503,West,"Office Supplies",Paper,12.96,2,0.00,6.22
+"Standard Class",Corporate,"United States",Riverside,California,92503,West,"Office Supplies",Appliances,134.48,4,0.00,34.96
+"First Class",Corporate,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,17.12,2,0.00,8.05
+"Standard Class",Corporate,"United States",Torrance,California,90503,West,"Office Supplies",Binders,6.10,2,0.20,2.21
+"Standard Class",Corporate,"United States",Torrance,California,90503,West,Furniture,Tables,1114.27,4,0.20,41.79
+"Standard Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,32.40,5,0.00,15.55
+"Standard Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Storage,540.57,3,0.00,140.55
+"Standard Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Binders,167.76,5,0.20,62.91
+"First Class",Consumer,"United States",Mesa,Arizona,85204,West,Furniture,Tables,393.17,3,0.50,-204.45
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,Furniture,Furnishings,516.49,7,0.20,-12.91
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,Furniture,Furnishings,1007.23,6,0.20,75.54
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,Furniture,Tables,2065.32,12,0.40,-619.60
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,25.34,6,0.20,7.92
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Furniture,Furnishings,25.47,4,0.20,7.64
+"Standard Class",Consumer,"United States","Round Rock",Texas,78664,Central,"Office Supplies",Art,27.17,2,0.20,2.72
+"Standard Class",Consumer,"United States","Round Rock",Texas,78664,Central,Furniture,Bookcases,78.85,2,0.32,-11.60
+"Standard Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Storage,173.80,5,0.00,43.45
+"Second Class",Consumer,"United States",Phoenix,Arizona,85023,West,Technology,Phones,29.59,1,0.20,2.59
+"Second Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Binders,4.75,2,0.70,-3.17
+"Second Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Paper,15.55,3,0.20,5.64
+"Same Day",Consumer,"United States",Oceanside,California,92054,West,Furniture,Furnishings,204.60,2,0.00,53.20
+"Standard Class",Corporate,"United States","San Francisco",California,94110,West,Furniture,Chairs,321.57,2,0.20,28.14
+"Standard Class","Home Office","United States",Fayetteville,Arkansas,72701,South,"Office Supplies",Binders,6.24,2,0.00,3.06
+"First Class",Corporate,"United States","San Francisco",California,94110,West,"Office Supplies",Envelopes,21.88,2,0.00,10.94
+"Second Class",Consumer,"United States","Boca Raton",Florida,33433,South,"Office Supplies",Labels,4.61,2,0.20,1.67
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Labels,9.82,2,0.00,4.81
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Art,35.97,3,0.00,9.71
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Paper,12.96,2,0.00,6.22
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Paper,191.60,4,0.00,91.97
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Labels,8.64,3,0.00,4.23
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Storage,501.81,3,0.00,0.00
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Furniture,Furnishings,127.10,6,0.20,28.60
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Phones,124.20,3,0.40,-31.05
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,18.59,2,0.70,-13.63
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Labels,30.07,3,0.20,10.15
+"Second Class","Home Office","United States","New York City","New York",10011,East,Technology,Phones,160.93,7,0.00,3.22
+"Second Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Binders,75.79,3,0.20,25.58
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,"Office Supplies",Binders,1.08,2,0.70,-0.79
+"First Class",Corporate,"United States",Detroit,Michigan,48205,Central,Technology,Machines,3059.98,2,0.10,680.00
+"First Class",Consumer,"United States",Wilmington,"North Carolina",28403,South,"Office Supplies",Binders,3.28,2,0.70,-2.63
+"First Class",Corporate,"United States",Columbus,Indiana,47201,Central,"Office Supplies",Paper,34.02,3,0.00,16.67
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Chairs,599.29,6,0.10,93.22
+"Second Class",Consumer,"United States",Louisville,Colorado,80027,West,"Office Supplies",Art,3.39,1,0.20,0.81
+"Second Class",Consumer,"United States",Louisville,Colorado,80027,West,Technology,Phones,559.98,2,0.20,56.00
+"Second Class",Consumer,"United States",Louisville,Colorado,80027,West,Furniture,Chairs,603.92,5,0.20,75.49
+"Standard Class","Home Office","United States",Pasadena,Texas,77506,Central,"Office Supplies",Labels,7.97,2,0.20,2.59
+"Standard Class","Home Office","United States",Pasadena,Texas,77506,Central,"Office Supplies",Envelopes,27.97,4,0.20,9.44
+"Standard Class","Home Office","United States",Pasadena,Texas,77506,Central,Technology,Machines,336.51,3,0.40,44.87
+"Same Day",Consumer,"United States",Houston,Texas,77041,Central,"Office Supplies",Binders,1.11,2,0.80,-1.89
+"Standard Class",Corporate,"United States",Auburn,"New York",13021,East,Furniture,Furnishings,520.05,5,0.00,72.81
+"Standard Class",Corporate,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,17.97,3,0.00,5.21
+"Second Class","Home Office","United States",Jacksonville,Florida,32216,South,Furniture,Chairs,1166.92,5,0.20,131.28
+"First Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Binders,14.62,2,0.20,5.48
+"First Class",Consumer,"United States","San Jose",California,95123,West,"Office Supplies",Fasteners,10.23,3,0.00,4.91
+"First Class",Consumer,"United States","San Jose",California,95123,West,"Office Supplies",Paper,154.90,5,0.00,69.71
+"Standard Class",Corporate,"United States","Virginia Beach",Virginia,23464,South,"Office Supplies",Binders,2715.93,7,0.00,1276.49
+"Standard Class",Corporate,"United States","Virginia Beach",Virginia,23464,South,Technology,Phones,617.97,3,0.00,173.03
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,"Office Supplies",Envelopes,10.67,1,0.00,4.91
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,"Office Supplies",Storage,36.63,3,0.00,9.89
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Furnishings,24.10,5,0.00,9.16
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Furnishings,33.11,7,0.00,12.91
+"Standard Class","Home Office","United States",Vancouver,Washington,98661,West,"Office Supplies",Art,44.02,2,0.00,11.45
