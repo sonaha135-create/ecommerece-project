@@ -360,12 +360,7 @@ This project addresses these questions using **SQL analysis and an interactive P
 ---
 
 ## 📷 Dashboard Preview
-
-Add your Power BI dashboard screenshot here.
-
-Example:
-
-![Superstore Power BI Dashboard](Dashboard/dashboard_screenshot.png)
+attached
 
 ---
 
